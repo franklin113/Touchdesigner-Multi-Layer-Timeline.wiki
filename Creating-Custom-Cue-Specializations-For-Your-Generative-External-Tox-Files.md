@@ -1,4 +1,4 @@
-We have a system for filling in the cue's "Specialized" page with custom parameters from external tox. The CueSpec class has a member called CustomTypePage.
+We have a system for filling in the cue's "Specialized" page with custom parameters from external tox. The CueSpec class has a member called CustomTypePage.  If you pass in a page object from your tox into this within your drop script, your parameters will show up in the Specialized page.
 
 `
 
