@@ -18,7 +18,7 @@ class CueSpec:
 
 `
 
-Next we need to provide the data for the specialized cue data. Specialized cue data is the data specific to the type of cue you are building. The drop script will pass a dictionary with key/value pairs for each parameter in the cue.
+Next we need to provide the data for the specialized cue data. Specialized cue data is the data specific to the type of cue you are building. The user's drop script will pass a dictionary with key/value pairs for each parameter in the cue.
 
 ![Cue Types](https://user-images.githubusercontent.com/22523703/81588401-74a39600-9386-11ea-860b-379e29ce8e01.png)
 
