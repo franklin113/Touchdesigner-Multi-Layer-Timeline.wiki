@@ -10,6 +10,6 @@ Found here, /Program/Interface/Multi_Layer_Timeline/Timeline3D/Playback, we have
 
 # How do I trigger an event?
 
-### Override the derived class' methods. A "Start" callback will probably end up meaning something entirely different for every user.
+### Override the derived class' methods. A "Start" callback will probably end up meaning something entirely different for every user so how would we define this for you?
 ![image](https://user-images.githubusercontent.com/22523703/81624597-958adc00-93c4-11ea-88b1-ed21a71f430e.png)
 An example derived class, Osc Type Cue.
